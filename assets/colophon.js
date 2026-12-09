@@ -218,10 +218,10 @@ export function periodOfRow(row) {
   const s = norm(row.periodRaw);
   if (!s) return { code: "", name: "", known: false };
   const byName = Object.entries(PERIODS).find(([, v]) => v.ko === s || v.en.toLowerCase() === s.toLowerCase());
-  if (byName) return { code: byName[0], name: byName[1].ko, known: true };
+  if (byName) return { code: byName[0], name: byName[1].ko, en: byName[1].en, known: true };
   const byCode = PERIODS[s];
-  if (byCode) return { code: s, name: byCode.ko, known: true };
-  return { code: "", name: s, known: false };
+  if (byCode) return { code: s, name: byCode.ko, en: byCode.en, known: true };
+  return { code: "", name: s, en: s, known: false };
 }
 
 /* ── 판정 ─────────────────────────────────────────────── */
