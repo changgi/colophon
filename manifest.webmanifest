@@ -1,0 +1,14 @@
+{
+  "name": "colophon",
+  "short_name": "Colophon",
+  "description": "간행물 발간 대장의 발간등록번호·발간주기 기호·ISBN/ISSN·송부 기한을 판정하고 어긋난 행을 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#22304d",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
